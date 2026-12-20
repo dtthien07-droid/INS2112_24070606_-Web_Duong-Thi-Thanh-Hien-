@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Gallery Grid with Flexbox */
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;            /* items flow to next line when space runs out */
+      gap: 15px;
+    }
+ 
+    .gallery-item {
+      flex: 1 1 200px;            /* grow, shrink, start at 200px */
+      border-radius: 8px;
+      overflow: hidden;           /* clips images that exceed container */
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+ 
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+      display: block;             /* removes bottom gap under inline images */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Community Club</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+ 
+  <main>
+    <h2>Photo Gallery</h2>
+ 
+    <div class="gallery">
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/007a4d/ffffff?text=Photo+1" alt="Web Design Workshop">
+      </div>
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/1a56db/ffffff?text=Photo+2" alt="Music Night">
+      </div>
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/e0a030/ffffff?text=Photo+3" alt="Team project session">
+      </div>
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/8b5cf6/ffffff?text=Photo+4" alt="Group photo">
+      </div>
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/ef4444/ffffff?text=Photo+5" alt="Sharing session">
+      </div>
+      <div class="gallery-item">
+        <img src="https://placehold.co/600x400/0f766e/ffffff?text=Photo+6" alt="Club meetup">
+      </div>
+    </div>
+  </main>
+ 
+  <footer>
+    <p>&copy; 2026 Community Club. All rights reserved.</p>
+  </footer>
+</body>
+</html>
+ 

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sign-up</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 30px; }
+    form {
+      width: 300px;
+      border: 2px solid black;
+      padding: 20px;
+    }
+    label { display: block; margin-bottom: 5px; } // nhãn cho các ô nhập liệu; nếu không có display: block thì nhãn sẽ nằm ngang với ô nhập liệu
+    input { margin-bottom: 15px; padding: 5px; width: 95%; }
+    button { padding: 8px 20px; }
+    #result { margin-top: 20px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>Sign-up</h2>
+
+  <form> // khung chứa biểu mẫu đăng ký
+    <label for="fullname">Full name</label> // nhãn cho ô nhập tên đầy đủ
+    <input type="text" id="fullname"> //khai báo ô nhập liệu với kiểu text và id là fullname
+
+    <label for="participants">Number of participants</label> // nhãn cho ô nhập số lượng người tham gia
+    <input type="number" id="participants"> //khai báo ô nhập liệu với kiểu number và id là participants
+
+    <button type="button" onclick="confirmForm()">Confirm</button>
+  </form>
+
+  <p id="result"></p> // đoạn văn trống nằm dưới form, hiển thị kết quả
+
+  <script>
+    function confirmForm() {
+      var name = document.getElementById("fullname").value;
+      var number = document.getElementById("participants").value;
+      var result = document.getElementById("result");
+
+      if (name.trim() === "" || number === "") {
+        result.textContent = "Please enter both values.";
+      } else {
+        result.textContent = "Name: " + name + " | Number of participants: " + number;
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sports Club</title>
+  <style>
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; } // khi nhấp vào liên kết, trang sẽ cuộn mượt đến phần được liên kết và có khoảng cách 70px từ đầu trang
+    body { font-family: Arial, sans-serif; margin: 15px; padding-bottom: 100vh; }
+    nav { display: flex; gap: 10px; background: #333; padding: 8px; margin-bottom: 10px; position: sticky; top: 0; } // thanh điều hướng sẽ dính vào đầu trang khi cuộn
+    nav a { color: white; text-decoration: none; padding: 4px 8px; } // liên kết trong thanh điều hướng có màu trắng, không gạch chân và có khoảng cách bên trong
+    nav a:hover { background: #666; } // hiệu ứng khi rê chuột vào liên kết
+    .box { border: 1px solid #333; padding: 8px; margin-bottom: 8px; } // MỌi phần có class="box" sẽ có viền và khoảng cách bên trong
+    .box h2 { margin: 0; font-size: 16px; font-weight: normal; } // tiêu đề trong phần box có font-size 16px và không in đậm
+    .box:target { background: #fff3b0; } // khi phần box được liên kết đến (ví dụ: #home), nền của nó sẽ chuyển sang màu vàng nhạt
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#activities">Activities</a> // liên kết đến phần hoạt động
+    <a href="#schedule">Schedule</a>
+    <a href="#join">Join</a>
+  </nav>
+
+  <section id="home" class="box"><h2>Home</h2></section>  //id="home" là thuộc tính định danh của phần Home, class="box" là lớp CSS áp dụng cho phần này
+  <section id="activities" class="box"><h2>Activities</h2></section>
+  <section id="schedule" class="box"><h2>Schedule</h2></section>
+  <section id="join" class="box"><h2>Join</h2></section>
+</body>
+</html>

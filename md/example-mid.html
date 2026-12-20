@@ -1,0 +1,223 @@
+
+/* Criteria 17: File nằm trong thư mục css/style.css */
+/* Criteria 19: Cú pháp CSS hợp lệ, không thiếu dấu chấm phẩy hay ngoặc nhọn */
+/* Criteria 20: Định dạng đồng nhất, có comment phân nhóm rõ ràng */
+
+/* ===== BODY ===== */
+body {
+    font-family: Georgia, serif;         /* Criteria 1: font-family đúng chuẩn */
+    margin: 0;                            /* Criteria 2: margin: 0 */
+    background-color: #faf7f2;           /* Criteria 2: background-color: #faf7f2 */
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+    color: #2c3e50;                      /* Criteria 3: color: #2c3e50 */
+    text-align: center;                  /* Criteria 4: text-align: center */
+}
+
+/* ===== PARAGRAPHS ===== */
+p {
+    font-size: 18px;                     /* Criteria 5: font-size: 18px */
+    line-height: 1.6;                    /* Criteria 6: line-height: 1.6 */
+    color: #444;                         /* Criteria 7: color: #444 */
+}
+
+/* ===== CARD ===== */
+.card {
+    background-color: #fff;              /* Criteria 8: background-color: #fff */
+    padding: 15px;                       /* Criteria 9: padding: 15px */
+    border-radius: 8px;                  /* Criteria 10: border-radius: 8px (Tránh bẫy 3) */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Criteria 11: box-shadow (Tránh bẫy 3) */
+}
+
+/* ===== NAVIGATION ===== */
+nav {
+    background-color: #2c3e50;           /* Criteria 12: background-color: #2c3e50 */
+    padding: 12px;                       /* Criteria 13: padding: 12px */
+}
+
+nav a {
+    color: #ecf0f1;                      /* Criteria 14: color: #ecf0f1 */
+    text-decoration: none;               /* Criteria 15: text-decoration: none */
+    margin-right: 20px;                  /* Criteria 16: margin-right: 20px */
+}
+
+/* ===== ACTIVE LINK (PROBLEM 4) ===== */
+nav a.active {
+    font-weight: bold;                   /* Problem 4 Req 4 & Criteria 6: font-weight: bold */
+    color: #f39c12;                      /* Problem 4 Req 4 & Criteria 6: color: #f39c12 */
+}
+
+/* ===== CONTAINER WRAPPER ===== */
+.container {
+    max-width: 960px;                    /* Wrapper căn chỉnh khung hiển thị */
+    margin: 0 auto;                      /* Căn giữa trang */
+    padding: 20px;                       /* Khoảng cách đệm bên trong */
+}
+
+/* ===== FOOTER ===== */
+footer {
+    text-align: center;                  /* Căn giữa nội dung footer */
+    padding: 15px;                       /* Khoảng cách đệm footer */
+    color: #444;                         /* Màu chữ footer */
+}
+---------------------------------------------------------------------------------------------------------------------
+about.html
+
+<!DOCTYPE html> <!-- Problem 1 Req 1: DOCTYPE chuẩn HTML5 ở dòng 1 -->
+<html lang="en"> <!-- Problem 1 Req 2: Thẻ <html> mở chuẩn -->
+<head> <!-- Problem 1 Req 2: Thẻ <head> mở chuẩn -->
+    <meta charset="UTF-8"> <!-- Khai báo bảng mã chuẩn -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Khai báo viewport responsive -->
+    <title>About — BrightPages Book Club</title> <!-- Problem 1 Req 3: Title đúng từng chữ -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Problem 2 Criteria 18: Link CSS từ css/style.css -->
+</head>
+<body> <!-- Problem 1 Req 2: Thẻ <body> mở chuẩn -->
+
+    <!-- Header dùng ngữ nghĩa semantic -->
+    <header>
+        <h1>About BrightPages Book Club</h1> <!-- Problem 1 Req 4: h1 đúng từng chữ -->
+    </header>
+
+    <!-- Problem 4 Req 1 & Criteria 1: Thanh nav đồng bộ cả 3 trang -->
+    <nav>
+        <!-- Problem 4 Req 2 & Criteria 4: Dùng đường dẫn tương đối, không có ../ -->
+        <a href="index.html">Home</a>
+        <!-- Problem 4 Req 3 & Criteria 5: Trang about có class="active" ở link About -->
+        <a href="about.html" class="active">About</a>
+        <a href="activities.html">Activities</a>
+    </nav>
+
+    <!-- Wrapper bao bọc cấu trúc -->
+    <div class="container">
+        <!-- Problem 3 Req semantic: Thẻ main chứa nội dung chính -->
+        <main>
+            <!-- Problem 1 Req 5: Đoạn văn 1 có từ 2 câu trở lên về nguồn gốc clb -->
+            <p>BrightPages Book Club is a vibrant community established in September 2023 for enthusiastic student readers. We warmly welcome learners from all majors who share a passion for literary discussion and creative storytelling.</p>
+
+            <!-- Problem 1 Req 6: Đoạn văn 2 có từ 2 câu trở lên về hoạt động mỗi tháng -->
+            <p>Every month, our members select a thought-provoking novel and participate in interactive weekly book discussions. We also organize writing workshops and host lively book review exchanges to deepen our critical reading skills.</p>
+
+            <!-- Problem 1 Req 7: Unordered list <ul> với ĐÚNG CHÍNH XÁC 4 thẻ <li> (Tránh bẫy 1) -->
+            <ul>
+                <li>Free monthly discussion guides and recommended reading lists</li> <!-- Mục 1/4 -->
+                <li>Exclusive access to physical book swaps and meetups</li>       <!-- Mục 2/4 -->
+                <li>Opportunities to write and publish member reviews online</li>     <!-- Mục 3/4 -->
+                <li>Special student discounts on literature at local bookstores</li>  <!-- Mục 4/4 -->
+            </ul>
+
+            <!-- Problem 1 Req 8: Thẻ img có src="images/logo.png" và thuộc tính alt mô tả -->
+            <img src="images/logo.png" alt="BrightPages Book Club logo">
+        </main>
+    </div>
+
+    <!-- Problem 4 Req 6 & Criteria 8: Footer giống từng ký tự so với index.html -->
+    <footer>
+        <p>Copyright 2026 BrightPages Book Club</p> <!-- Tránh bẫy 2: Bản quyền năm 2026 -->
+    </footer>
+
+</body> <!-- Problem 1 Req 2: Đóng thẻ body đầy đủ -->
+</html> <!-- Problem 1 Req 2: Đóng thẻ html đầy đủ -->
+
+
+-------------------------------------------------------------------------------------------------------------
+indext.html
+<!DOCTYPE html> <!-- Problem 3 Criteria 1: DOCTYPE ở dòng 1 -->
+<html lang="en"> <!-- Problem 3 Criteria 1: Cấu trúc html chuẩn -->
+<head> <!-- Problem 3 Criteria 1: Thẻ head chuẩn -->
+    <meta charset="UTF-8"> <!-- Khai báo charset UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Thẻ viewport chuẩn -->
+    <title>Home — BrightPages Book Club</title> <!-- Tiêu đề trang chủ rõ ràng -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Problem 3 Criteria 2 & Problem 2 Criteria 18: Link CSS -->
+</head>
+<body> <!-- Problem 3 Criteria 1: Thẻ body chuẩn -->
+
+    <!-- Problem 3 Criteria 3 & 8: Thẻ <header> ngữ nghĩa chứa h1 tên club -->
+    <header>
+        <h1>BrightPages Book Club</h1> <!-- Header h1 chứa đúng tên club -->
+    </header>
+
+    <!-- Problem 3 Criteria 4 & Problem 4 Req 1: Thẻ <nav> ngữ nghĩa với 3 link -->
+    <nav>
+        <!-- Problem 4 Criteria 5: Trang index có class="active" tại Home -->
+        <a href="index.html" class="active">Home</a>
+        <!-- Problem 4 Criteria 4: Link tương đối đến about.html không dùng ../ -->
+        <a href="about.html">About</a>
+        <!-- Problem 4 Criteria 4: Link tương đối đến activities.html không dùng ../ -->
+        <a href="activities.html">Activities</a>
+    </nav>
+
+    <!-- Problem 3 Criteria 5: Wrapper div.container bao bọc theo đúng sơ đồ -->
+    <div class="container">
+        <!-- Problem 3 Criteria 5 & 8: Thẻ <main> ngữ nghĩa bên trong container -->
+        <main>
+            <!-- Problem 3 Criteria 5: h2 Welcome to BrightPages Book Club -->
+            <h2>Welcome to BrightPages Book Club</h2>
+
+            <!-- Problem 3 Criteria 5: Đoạn văn chào mừng ít nhất 2 câu -->
+            <p>Welcome to BrightPages Book Club, the ideal meeting place for book lovers on campus. Here you can explore diverse literary genres, share perspectives with peers, and cultivate a lasting habit of lifelong reading.</p>
+
+            <!-- Problem 3 Sơ đồ & Tránh bẫy 3: Khối div.card chứa h3 và đoạn văn ngắn -->
+            <div class="card">
+                <h3>Book of the Month</h3> <!-- Tiêu đề h3 trong card -->
+                <p>Join our roundtable discussion this Friday evening as we analyze themes and character arcs from this month's featured read.</p> <!-- Đoạn p ngắn trong card -->
+            </div>
+
+            <!-- Problem 3 Criteria 6: Ảnh logo nằm bên trong thẻ main, có thuộc tính alt -->
+            <img src="images/logo.png" alt="BrightPages Book Club official logo">
+        </main> <!-- Problem 3 Criteria 9: Đóng thẻ main hợp lệ -->
+    </div> <!-- Problem 3 Criteria 9: Đóng thẻ container hợp lệ -->
+
+    <!-- Problem 3 Criteria 7 & 8: Thẻ <footer> ngữ nghĩa chứa đúng chữ bản quyền -->
+    <footer>
+        <p>Copyright 2026 BrightPages Book Club</p> <!-- Problem 3 Criteria 7 & Tránh bẫy 2: Copyright 2026 chuẩn xác -->
+    </footer>
+
+</body> <!-- Problem 3 Criteria 9: Đóng thẻ body hợp lệ -->
+</html> <!-- Problem 3 Criteria 9: Đóng thẻ html hợp lệ -->
+---------------------------------------------------------------------------------------------------------------------
+activities.html
+<!DOCTYPE html> <!-- Problem 4 Criteria 2: Cấu trúc HTML5 chuẩn từ dòng 1 -->
+<html lang="en"> <!-- Problem 4 Criteria 2: Mở thẻ html chuẩn -->
+<head> <!-- Problem 4 Criteria 2: Mở thẻ head chuẩn -->
+    <meta charset="UTF-8"> <!-- Khai báo UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Khai báo viewport -->
+    <title>Activities — BrightPages Book Club</title> <!-- Tiêu đề trang Activities -->
+    <link rel="stylesheet" href="css/style.css"> <!-- Problem 2 Criteria 18: Link CSS vào mọi trang -->
+</head>
+<body> <!-- Problem 4 Criteria 2: Mở thẻ body chuẩn -->
+
+    <!-- Header ngữ nghĩa đồng bộ -->
+    <header>
+        <h1>BrightPages Book Club</h1> <!-- Tiêu đề chung của website -->
+    </header>
+
+    <!-- Problem 4 Req 1 & Criteria 3: Thanh nav đồng nhất cả 3 trang -->
+    <nav>
+        <!-- Problem 4 Criteria 4: Đường dẫn tương đối chuẩn xác -->
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <!-- Problem 4 Req 3 & Criteria 5: Trang activities có class="active" ở link Activities -->
+        <a href="activities.html" class="active">Activities</a>
+    </nav>
+
+    <!-- Container bọc nội dung thống nhất layout -->
+    <div class="container">
+        <!-- Thẻ main ngữ nghĩa -->
+        <main>
+            <!-- Problem 4 Req 5: Tiêu đề h1 đúng từng chữ "Reading Activities" -->
+            <h1>Reading Activities</h1>
+
+            <!-- Problem 4 Req 5: Đoạn văn chứa từ 2 câu trở lên -->
+            <p>Our weekly reading circles provide a friendly atmosphere for students to debate key literary themes and share favorite passages. Furthermore, our seasonal reading marathons challenge participants to discover new authors and expand their personal reading lists.</p>
+        </main>
+    </div>
+
+    <!-- Problem 4 Req 6 & Criteria 8: Footer giống từng byte/ký tự so với index.html -->
+    <footer>
+        <p>Copyright 2026 BrightPages Book Club</p> <!-- Tránh bẫy 2: Bản quyền 2026 hoàn toàn đồng nhất -->
+    </footer>
+
+</body> <!-- Problem 4 Criteria 2: Đóng thẻ body hợp lệ -->
+</html> <!-- Problem 4 Criteria 2: Đóng thẻ html hợp lệ -->

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Activity Registration</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .wrap { width: 300px; }
+    h2 { font-size: 18px; }
+    form { border: 1px solid #333; padding: 15px; }
+    label { display: block; margin-bottom: 5px; }
+    input, select { display: block; width: 100%; box-sizing: border-box; padding: 6px; margin-bottom: 15px; }
+    button { padding: 8px 18px; background: #ddd; border: 1px solid #333; font-weight: bold; }
+    #result { margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h2>Activity registration</h2>
+
+    <form>
+      <label for="name">Full name</label>
+      <input id="name" type="text">
+
+      <label for="activity">Activity</label>
+      <select id="activity">
+        <option>Drawing</option>
+        <option>Origami</option>
+        <option>Poster Design</option>
+      </select>
+
+      <button type="button" onclick="register()">Register</button>
+    </form>
+
+    <p id="result">Result appears here</p>
+  </div>
+
+  <script>
+    function register() {
+      const name = document.getElementById("name").value.trim();
+      const activity = document.getElementById("activity").value;
+      const result = document.getElementById("result");
+
+      if (name === "") {
+        result.textContent = "Please enter your name.";
+      } else {
+        result.textContent = "Name: " + name + " | Activity: " + activity;
+      }
+    }
+  </script>
+</body>
+</html>
